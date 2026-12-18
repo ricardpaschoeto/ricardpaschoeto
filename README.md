@@ -32,7 +32,7 @@ I build data-driven solutions for systems operations: predictive analytics, anom
 - Machine learning and nuclear instrumentation & control (I&C) at **Eletronuclear**
 - Safety I&C experience in **Germany** and systems commissioning in **Finland**
 - **MIT** Micromaster in Statistics and Data Science
-- **Stanford** Graduate Certificate in Robotics / Autonomous Systems (in progress, expected June 2027)
+- **Stanford** Graduate Certificate in Robotics / Autonomous Systems (in progress, expected June 2027) — coursework: [Robotics and Autonomous Systems Graduate Certificate](https://github.com/ricardpaschoeto/Robotics-and-Autonomous-Systems-Graduate-Certificate)
 - Electronic and Computer Engineering, **UFRJ**
 
 ### Core toolkit
