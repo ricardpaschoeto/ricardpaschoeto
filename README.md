@@ -37,7 +37,7 @@ I build data-driven solutions for systems operations: predictive analytics, anom
 
 ### Core toolkit
 
-`Python` · `PyTorch` · `scikit-learn` · `pandas` · `NumPy` · `SciPy` · `LangChain` · `Chroma` · `Streamlit` · `ROS` · `CARLA` · `MATLAB/Simulink` · `Git`
+`Python` · `PyTorch` · `scikit-learn` · `pandas` · `NumPy` · `SciPy` · `FastAPI` · `SQL` · `LangChain` · `Chroma` · `Streamlit` · `ROS` · `CARLA` · `MATLAB/Simulink` · `Git`
 
 ---
 
